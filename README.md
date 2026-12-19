@@ -1,4 +1,4 @@
-# Hi, I'm Majharul Islam 👋
+# Hi, I'm Majharul Islam 
 
 ### Software Engineer | Laravel Backend Specialist | Full Stack Developer
 
